@@ -1,0 +1,13 @@
+[package]
+name = "joy-uart"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+rclrs = "0.8"
+ros-env = "0.3"
+serialport = { version = "4", default-features = false }
+
+[build-dependencies]
+cc = "1"
